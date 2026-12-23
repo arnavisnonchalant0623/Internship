@@ -1,0 +1,193 @@
+#div1{
+    border-top: 3px solid red;
+    border-right: 3px solid yellow;
+    border-bottom: 3px solid green;
+    border-left: 3px solid blue;
+    width: 200px;               
+    height: 200px;
+    background-color: white;
+    display: inline-block;
+    border-radius: 10px;
+}
+#div2{
+    border-top: 5px solid red;
+    border-right: 5px solid yellow;
+    border-bottom: 3px solid green;
+    border-left: 3px solid blue;
+    width: 200px;               
+    height: 200px;
+    background-color: white;
+    display: inline-block;
+    border-radius: 10px ;
+}
+#div3{
+   border-top: 3px solid red;
+    border-right: 3px solid yellow;
+    border-bottom: 3px solid green;
+    border-left: 3px solid blue;
+    width: 200px;               
+    height: 200px;
+    background-color: white;
+    display: inline-block;
+    border-radius: 30px ;
+}
+#div4{
+    border-top: 3px solid red;
+    border-right: 3px solid yellow;
+    /* border-bottom: 3px solid green; */
+    border-left: 3px solid blue;
+    width: 200px;               
+    height: 200px;
+    background-color: white;
+    display: inline-block;
+    border-radius: 50px ;
+}
+#div5{
+    border-top: 3px solid red;
+    border-right: 3px solid yellow;
+    /* border-bottom: 3px solid green; */
+    border-left: 3px solid blue;
+    width: 200px;               
+    height: 200px;
+    background-color: white;
+    display: inline-block;
+    border-top-right-radius: 40%;
+    border-top-left-radius: 30px;
+
+}
+#div6{
+    border-top: 3px solid red;
+    border-right: 3px solid yellow;
+    border-bottom: 10px solid green;
+    border-left: 20px solid blue;
+    width: 200px;               
+    height: 200px;
+    background-color: white;
+    display: inline-block;
+    border-top-right-radius: 40%;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 50%;
+    border-top-left-radius: 30px;
+}
+#div7{
+    border-top: 3px solid red;
+    border-right: 3px solid yellow;
+    border-bottom: 3px solid green;
+    border-left: 3px solid blue;
+    width: 200px;               
+    height: 200px;
+    background-color: white;
+    display: inline-block;
+    border-radius: 50%;
+}
+#div8{
+    border-top: 3px solid red;
+    border-right: 3px solid yellow;
+    border-bottom: 3px solid green;
+    border-left: 3px solid blue;
+    width: 200px;               
+    height: 200px;
+    background-color: white;
+    display: inline-block;
+    border-radius: 50% 50% 0% 0%;
+}
+#div9{
+    border-top: 10px solid red;
+    border-right: 10px solid yellow;
+    border-bottom: 10px solid green;
+    border-left: 10px solid blue;
+    width: 200px;               
+    height: 200px;
+    background-color: white;
+    display: inline-block;
+    border-radius: 20px;
+}
+#div10{
+    border-top: 30px solid red;
+    border-right: 30px solid yellow;
+    border-bottom: 30px solid green;
+    border-left: 30px solid blue;
+    width: 200px;               
+    height: 200px;
+    background-color: white;
+    display: inline-block;
+    border-radius: 40%/15% ;
+}
+#div11{
+    width: 150px;               
+    height: 150px;
+    margin: 10px;
+    background-color: orangered;
+    display: inline-block;
+    border-radius: 10px;
+}
+#div12{
+    width: 150px;               
+    height: 150px;
+    margin: 10px;
+    background-color: orangered;
+    display: inline-block;
+    border-radius: 20px;
+}
+#div13{
+    width: 150px;               
+    height: 150px;
+    margin: 10px;
+    background-color: orangered;
+    display: inline-block;
+    border-radius: 30px;
+}
+#div14{
+    width: 150px;               
+    height: 150px;
+    margin: 10px;
+    background-color: orangered;
+    display: inline-block;
+    border-radius: 40px;
+}
+#div15{
+    width: 150px;               
+    height: 150px;
+    margin: 10px;
+    background-color: orangered;
+    display: inline-block;
+    border-radius: 40px 50% 0 0;
+}
+#div16{
+    width: 150px;               
+    height: 150px;
+    margin: 10px;
+    background-color: orangered;
+    display: inline-block;
+    border-radius: 10px 50% 10px 70%;
+}
+#div17{
+    width: 150px;               
+    height: 150px;
+    margin: 10px;
+    background-color: orangered;
+    display: inline-block;
+    border-radius: 50%;
+}
+#div18{
+    width: 150px;               
+    height: 150px;
+    margin: 10px;
+    background-color: orangered;
+    display: inline-block;
+    border-radius: 50% 50% 0 0;
+}#div19{
+    width: 150px;               
+    height: 150px;
+    margin: 10px;
+    background-color: orangered;
+    display: inline-block;
+    border-radius: 10px;
+}#div20{
+    width: 150px;               
+    height: 150px;
+    margin: 10px;
+    background-color: orangered;
+    display: inline-block;
+    border-radius: 40%/15%;
+}

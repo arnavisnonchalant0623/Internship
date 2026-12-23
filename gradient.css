@@ -1,0 +1,51 @@
+.box1{
+    height: 500px;
+    width: 500px;
+background: linear-gradient(135deg,
+  purple,
+  hsl(326, 65%, 39%),
+  #E1306C,
+  #F77737,
+  #FCAF45,
+  #833AB4
+);
+    border-radius: 80px;
+    border:1px solid;
+    margin: 0 auto;
+    box-shadow: 20px 20px 4px grey;
+}
+.box2{
+    height: 400px;
+    width: 400px;
+    border: 20px solid rgb(241, 241, 241);
+    border-radius: 80px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.box3{
+    height: 200px;
+    width: 200px;
+    border: 20px solid rgb(241, 241, 241);
+    border-radius: 50%;
+    margin-top: 90px;
+    margin-left: 80px;
+}
+.box4{
+    height: 50px;
+    width: 50px;
+    border: 1px solid rgb(241, 241, 241);
+    background: rgb(241, 241, 241);
+    border-radius: 50%;
+    margin-top: -280px;
+    margin-left: 300px;
+
+}
+
+h1{
+  text-align: center;
+  font-size: 50px;
+  font-family: "Grenze Gotisch", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
