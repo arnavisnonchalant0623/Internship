@@ -1,0 +1,112 @@
+body{
+        background-color: black;
+    }
+    .box{
+        height: 150px;
+        width: 120px;
+        border: 1px solid rgb(255, 255, 255);
+        display: inline-block;
+        
+    }
+    #box1{
+        position: relative;
+        top: 157px;
+        background-image: url(./harley1.jpeg);
+        background-size: contain;
+    }
+    #box2{
+        
+        background-image: url(./harley.avif);
+        background-size: contain;
+    }
+    #box3{
+        position: relative;
+        top: 157px;
+        background-image: url(./harley1.jpeg);
+        background-size: contain;
+    }
+    #box4{
+        background-image: url(./harley.avif);
+        background-size: contain;
+    }
+    #box5{
+        position: relative;
+        top: 157px;
+        background-image: url(./harley1.jpeg);
+        background-size: contain;
+    }
+    #box6{
+        background-image: url(./harley.avif);
+        background-size: contain;
+    }
+    #box7{
+        position: relative;
+        top: 157px;
+        background-image: url(./harley1.jpeg);
+        background-size: contain;
+    }
+    #box8{
+        background-image: url(./harley.avif);
+        background-size: contain;
+    }
+    #box9{
+        position: relative;
+        top: 157px;
+        background-image: url(./harley1.jpeg);
+        background-size: contain;
+    }
+    #box10{
+        position: relative;
+        top: 313px;
+        background-image: url(./harley1.jpeg);
+        background-size: contain;
+    }
+    #box11{
+        position: relative;
+        top: 157px;
+
+        background-image: url(./harley.avif);
+        background-size: contain;
+    }
+    #box12{
+        position: relative;
+        top: 313px;
+        background-image: url(./harley1.jpeg);
+        background-size: contain;
+    }
+    #box13{
+        position: relative;
+        top: 157px;
+        background-image: url(./harley.avif);
+        background-size: contain;
+    }
+    #box14{
+        position: relative;
+        top: 313px;
+        background-image: url(./harley1.jpeg);
+        background-size: contain;
+    }
+    #box15{
+        position: relative;
+        top: 157px;
+        background-image: url(./harley.avif);
+        background-size: contain;
+    }
+    #box16{
+        position: relative;
+        top: 313px;
+        background-image: url(./harley1.jpeg);
+        background-size: contain;
+    }
+    #box17{
+        position: relative;
+        top: 157px;
+        background-image: url(./harley.avif);
+        background-size: contain;
+    }
+    #box18{
+        position: relative;
+        top: 313px;
+        background-image: url(./harley1.jpeg);
+        background-size: contain;
+    }
